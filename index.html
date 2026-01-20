@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rihan's Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="glass-bg"></div>
+
+    <header>
+        <nav class="container">
+            <div class="logo">My Portfolio<span>.</span></div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button id="toggleTheme" class="theme-btn">
+                <i data-lucide="moon" class="dark-icon"></i>
+                <i data-lucide="sun" class="light-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="home container">
+            <div class="hero-content">
+                <div class="profile-frame">
+                    <img src="profile.jpg" alt="Profile Photo" class="profile-img">
+                </div>
+                <h1>Hi, I'm <span class="highlight">Rihan Chougule</span></h1>
+                <p class="subtitle">AI & ML Deveoper • MERN stack Developer • Java  • Tech Enthusiast</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text full-width">
+                    <p>
+                        I have a strong foundation in computer science with hands-on experience in programming, data structures, and problem-solving. I've worked on multiple machine learning and computer vision projects, applying Python, OpenCV, and deep learning concepts to real-world problems. I enjoy building practical applications and continuously improving my skills through projects and competitive coding.
+                    </p>
+                    <div class="edu-card">
+                        <i data-lucide="graduation-cap"></i>
+                        <div>
+                            <strong>Degree Education</strong>
+                            <p>B.Tech (Computer Science and Engineering)</p>
+                            <strong>Schooling</strong>
+                            <p>Savarkar Prathishthan, Sangli</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Dropdowns -->
+            <div class="skills-dropdowns">
+                <div class="skill-dropdown">
+                    <button class="dropdown-header">
+                        <span>AI & ML</span>
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+                    <div class="dropdown-content">
+                        <ul>
+                            <li>Experience with supervised machine learning (classification & regression)</li>
+                            <li>Built ML models for kidney health prediction, fake news classification, and digit recognition (0–9)</li>
+                            <li>Strong understanding of data preprocessing, feature engineering, and model evaluation</li>
+                            <li>Hands-on experience with CNNs for image-based tasks</li>
+                            <li>Developed an emotion detection system using the FER2013 dataset</li>
+                            <li>Integrated ML models with real-time computer vision using OpenCV</li>
+                            <li>Working on hand/finger detection and gesture-based computer vision projects</li>
+                            <li>Proficient in Python with NumPy, Pandas, Matplotlib, and Scikit-learn</li>
+                            <li>Experience using TensorFlow/Keras for deep learning models</li>
+                            <li>Built interactive ML applications using Gradio</li>
+                            <li>Deployed ML models on Hugging Face Spaces</li>
+                            <li>Familiar with LLM APIs and chatbot-based AI applications</li>
+                            <li>Comfortable working in Jupyter Notebook for ML experimentation</li>
+                            <li>Strong ability to translate real-world problems into ML/AI solutions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skill-dropdown">
+                    <button class="dropdown-header">
+                        <span>MERN Stack Web App Development</span>
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+                    <div class="dropdown-content">
+                        <ul>
+                            <li>Strong understanding of MongoDB for storing and managing NoSQL data</li>
+                            <li>Experience designing schemas and performing CRUD operations using Mongoose</li>
+                            <li>Built RESTful APIs using Express.js and Node.js</li>
+                            <li>Knowledge of backend concepts like middleware, routing, and API validation</li>
+                            <li>Familiar with authentication and authorization basics (JWT, sessions)</li>
+                            <li>Experience handling API requests and responses using Postman</li>
+                            <li>Understanding of React.js fundamentals: components, props, state, and hooks</li>
+                            <li>Built responsive UI using React with basic CSS and component-based architecture</li>
+                            <li>Experience connecting React frontend with Node/Express backend</li>
+                            <li>Knowledge of client–server architecture and full-stack application flow</li>
+                            <li>Used Git & GitHub for version control and project collaboration</li>
+                            <li>Deployed full-stack or frontend applications using platforms like Vercel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-num">01</div>
+                    <div class="project-content">
+                        <h3>Project One</h3>
+                        <p>Cancer detection using machine learning techniques.</p>
+                        <div class="tech-tags">
+                            <span>Scikit-learn</span>
+                            <span>Neural Networks</span>
+                        </div>
+                        <a href="#" class="view-link">View Project <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-num">02</div>
+                    <div class="project-content">
+                        <h3>Project Two</h3>
+                        <p>Kidney Health Prediction using machine learning techniques and Gradio Interface .</p>
+                        <div class="tech-tags">
+                            <span>Tensorflow</span>
+                            <span>Gradio</span>
+                        </div>
+                        <a href="#" class="view-link">View Project <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-num">03</div>
+                    <div class="project-content">
+                        <h3>Project Three</h3>
+                        <p>Fake and Real News Detection using machine learning techniques.</p>
+                        <div class="tech-tags">
+                            <span>Tensrflow</span>
+                            <span>Data from Kaggle</span>
+                        </div>
+                        <a href="#" class="view-link">View Project <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section id="achievements" class="container">
+            <div class="section-header">
+                <h2>Achievements</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="achievements-grid">
+                <!-- ACHIEVEMENT 1: Add your achievement here -->
+                <div class="achievement-card">
+                    <div class="achievement-image">
+                        <img src="achievement-1.png" alt="Achievement 1">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>specialization in AI & ML</h3>
+                        <!-- ADD YOUR ACHIEVEMENT DESCRIPTION HERE -->
+                        <p>Machine Learning specialization from Stanford University.</p>
+                    </div>
+                </div>
+
+                <!-- ACHIEVEMENT 2: Add your achievement here -->
+                <div class="achievement-card">
+                    <div class="achievement-image">
+                        <img src="achievement-2.jpeg" alt="Achievement 2">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>SmartCops Hack2k25 Runner-Up</h3>
+                        <!-- ADD YOUR ACHIEVEMENT DESCRIPTION HERE -->
+                        <p>Stood Runner Up in the SmartCops Hackathon(2k25).</p>
+                    </div>
+                </div>
+
+                <!-- ACHIEVEMENT 3: Add your achievement here -->
+                <div class="achievement-card">
+                    <div class="achievement-image">
+                        <img src="achievement-3.jpg" alt="Achievement 3">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>100 Days of Code.</h3>
+                        <!-- ADD YOUR ACHIEVEMENT DESCRIPTION HERE -->
+                        <p>Completed 100 Days of Python Coding Bootcamp.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="container">
+            <div class="section-header">
+                <h2>Experience</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="experience-grid">
+                <!-- EXPERIENCE 1: Add your internship here -->
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="Internship-1.jpeg" alt="Experience 1">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Sustainabilty Intern at Pruthvi Zero Waste, Miraj</h3>
+                        <p class="company">Pruthvi Zero Waste • 1 Month</p>
+                        <!-- ADD YOUR INTERNSHIP DESCRIPTION HERE -->
+                        <p>Worked on sustainability initiatives and environmental impact assessments.</p>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE 2: Add your internship here -->
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="Internship-2.jpeg" alt="Experience 2">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Web Developer at ACSES WCE Sangli</h3>
+                        <p class="company">ACSES WCE Sangli</p>
+                        <!-- ADD YOUR INTERNSHIP DESCRIPTION HERE -->
+                        <p>Developed and maintained websites for the organization, focusing on user experience and responsive design.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <div class="contact-card">
+                <div class="section-header">
+                    <h2>Let's Connect</h2>
+                    <p>Have a project in mind? Reach out and let's build something amazing.</p>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn primary full-width">
+                        Send Message <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p>© 2026 Rihan Chougule • student & Developer</p>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="logic.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
